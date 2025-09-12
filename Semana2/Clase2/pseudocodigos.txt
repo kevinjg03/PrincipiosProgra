@@ -1,0 +1,39 @@
+
+Solicitar al usuario tres numeros enteros para la operacion
+Mostrar un mensaje de "Ingrese tres numeros enteros (No letras/No caracteres especiales)"
+Esos numeros se van a almacenar en:
+n1
+n2
+n3
+
+Realizar la suma de los tres valores y almacenarlo en
+resultadoSuma
+
+Realizar la multiplicacion de los tres valores y almacenarlos en
+resultadoMultiplicacion
+
+Imprimir los valores de resultadoSuma
+Imprimir los valores de resultadoMultiplicacion
+
+Ejercicio 1 --------------------
+
+Unestudiante realiza tres exámenes durante el cuatrimestre, 
+los cuales tienen la misma ponderación.  
+Determine el promedio de dichos exámenes sabiendo que el 
+profesor debe ingresar la nota de cada examen.
+
+Tenemos tres examenes distintos con el mismo porcentaje
+Y se debe determinar el promedio
+
+Definir las variables de los examenes
+examen1
+examen2
+examen3
+
+Solicitar las notas de los examenes al profesor
+
+Se procede a calcular el promedio de los examenes
+Basandose en la formula
+( examen1 + examen2 + examen3 ) / 3
+
+imprimir resultado 
